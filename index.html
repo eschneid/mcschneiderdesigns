@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Premium Laser Engraved Designs</title>
+  <meta name="description" content="Custom laser engraved gifts, signage, and industrial marking. High-quality engraving on wood, metal, acrylic and leather." />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="/">
+        <img src="logo.png" alt="McSchneider Designs logo" class="site-logo">
+        <span class="brand-text">McSchneider Designs</span>
+      </a>
+      <nav class="main-nav">
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Premium Laser Engraved Designs</h1>
+        <p>Custom engraving on wood, metal, acrylic and leather — gifts, signage, awards, and industrial parts with precision and care.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#gallery">View Gallery</a>
+          <a class="btn" href="#contact">Get a Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="container services">
+      <h2>What We Offer</h2>
+      <div class="services-grid">
+        <article class="card">
+          <h3>Custom Gifts</h3>
+          <p>Personalized keepsakes — nameplates, photo plaques, tumblers, and more.</p>
+        </article>
+        <article class="card">
+          <h3>Signage & Branding</h3>
+          <p>Indoor/outdoor signs and branded merchandise with crisp engraving and finishes.</p>
+        </article>
+        <article class="card">
+          <h3>Industrial Marking</h3>
+          <p>Serial numbers, part IDs, and durable engravings for manufacturing and tools.</p>
+        </article>
+        <article class="card">
+          <h3>Bulk Orders</h3>
+          <p>Fast turnarounds and consistent quality for larger runs — ask about volume pricing.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="container gallery">
+      <h2>Gallery</h2>
+      <p class="lede">A selection of recent work — click images to enlarge. Replace these placeholders with your product photos.</p>
+      <div class="gallery-grid">
+        <img src="https://via.placeholder.com/600x400?text=Engraved+Wood" alt="Engraved wood plaque" data-large="https://via.placeholder.com/1200x800?text=Engraved+Wood">
+        <img src="https://via.placeholder.com/600x400?text=Metal+Tag" alt="Metal tag engraving" data-large="https://via.placeholder.com/1200x800?text=Metal+Tag">
+        <img src="https://via.placeholder.com/600x400?text=Leather+Wallet" alt="Engraved leather wallet" data-large="https://via.placeholder.com/1200x800?text=Leather+Wallet">
+        <img src="https://via.placeholder.com/600x400?text=Acrylic+Sign" alt="Acrylic sign" data-large="https://via.placeholder.com/1200x800?text=Acrylic+Sign">
+        <img src="https://via.placeholder.com/600x400?text=Custom+Tumbler" alt="Custom tumbler" data-large="https://via.placeholder.com/1200x800?text=Custom+Tumbler">
+        <img src="https://via.placeholder.com/600x400?text=Award+Plaque" alt="Award plaque" data-large="https://via.placeholder.com/1200x800?text=Award+Plaque">
+      </div>
+    </section>
+
+    <section id="pricing" class="container pricing">
+      <h2>Pricing & Turnaround</h2>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Small Runs</h3>
+          <p>Starting at $15 — ideal for gifts and single items.</p>
+        </div>
+        <div class="price-card">
+          <h3>Bulk Orders</h3>
+          <p>Contact us for a quote — discounted pricing for larger quantities.</p>
+        </div>
+        <div class="price-card">
+          <h3>Industrial</h3>
+          <p>Durable marking options and material testing available — request samples.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact & Quote</h2>
+      <p>Tell us about your project — materials, quantity, dimensions, and any artwork files.</p>
+      <form id="contactForm">
+        <div class="form-row">
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+          <input type="email" id="email" name="email" placeholder="Email" required>
+        </div>
+        <div class="form-row">
+          <input type="text" id="project" name="project" placeholder="Project (e.g., wooden plaque)" required>
+        </div>
+        <div class="form-row">
+          <textarea id="message" name="message" rows="5" placeholder="Details, sizes, quantities, files (link), anything else..."></textarea>
+        </div>
+        <div class="form-row form-actions">
+          <button type="submit" class="btn btn-primary">Send Request</button>
+          <a class="btn" href="mailto:info@example.com">Or email us</a>
+        </div>
+        <p class="hint">Tip: attach artwork files via cloud link in the message.</p>
+      </form>
+    </section>
+
+  </main>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <button id="modalClose" class="modal-close" aria-label="Close">×</button>
+    <img id="modalImg" src="" alt="">
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>© <span id="year"></span> LaserCraft. All rights reserved.</div>
+      <div class="socials">
+        <a href="https://www.instagram.com/eschneidoh/#" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.5A4.5 4.5 0 1 0 16.5 13 4.5 4.5 0 0 0 12 8.5zm6.2-3.7a1.1 1.1 0 1 0 1.1 1.1 1.1 1.1 0 0 0-1.1-1.1z"/></svg>
+          <span>Instagram</span>
+        </a>
+        <a href="https://www.facebook.com/eschneid" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2.2v-2.9h2.2V9.1c0-2.2 1.3-3.4 3.3-3.4.96 0 1.9.17 1.9.17v2.1h-1.08c-1.07 0-1.4.66-1.4 1.34v1.6h2.4l-.38 2.9h-2.02v7A10 10 0 0 0 22 12z"/></svg>
+          <span>Facebook</span>
+        </a>
+        <a href="#" aria-label="Etsy" target="_blank" rel="noopener noreferrer">
+          <!-- Etsy wordmark as inline SVG (uses page fonts if available) -->
+          <svg class="social-icon etsy-mark" viewBox="0 0 64 24" aria-hidden="true" focusable="false" role="img">
+            <text x="0" y="16" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="14">etsy</text>
+          </svg>
+          <span>Etsy</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
